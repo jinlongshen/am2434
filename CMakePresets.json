@@ -1,0 +1,17 @@
+{
+  "version": 3,
+  "configurePresets": [
+    {
+      "name": "lp-am243",
+      "displayName": "LP-AM243 single-core firmware",
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/.build"
+    }
+  ],
+  "buildPresets": [
+    {
+      "name": "lp-am243",
+      "configurePreset": "lp-am243"
+    }
+  ]
+}
