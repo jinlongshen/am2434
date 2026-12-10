@@ -51,6 +51,9 @@ Makefile
 install_manifest.txt
 compile_commands.json
 
+# Local CMake presets
+/CMakeUserPresets.json
+
 # Temporary files
 *.tmp
 *.log

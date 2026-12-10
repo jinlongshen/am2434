@@ -15,4 +15,7 @@ AccessModifierOffset: -4
 DerivePointerAlignment: false
 PointerAlignment: Right
 SortIncludes: Never
+---
+Language: Json
+DisableFormat: true
 ...
